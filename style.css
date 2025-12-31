@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background-color: linear-gradient(to right, #000000, #231f20);
+  background-image: radial-gradient(circle at top right, #231f20, #000000);
+  color: #ceff00;
+  text-align: center;
+  padding: 40px 20px;
+}
+h2 {
+  margin-bottom: 18px;
+  font-weight: 300;
+  font-size: 19px;
+}
+
+.icons a {
+  margin: 0 10px;
+  color: #ceff00;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+
+ .card{
+  background: linear-gradient(to right, #000000, #231f20);
+  border-radius: 16px;
+  margin: 15px auto;
+  max-width: 400px;
+  padding: 15px 20px;
+  display: flex;flex-direction: ;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s;
+  flex-direction: row; /* أضف هذا السطر */
+
+ 
+}
+
+
+
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card .left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.card .icon-box {
+  background: #0e0d0d;
+  padding: 35px;
+  border-radius: 12px;
+  font-size: 30px;
+  color: #ceff00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card .text {
+  text-align: left;
+  color: #ceff00;
+}
+
+.card .text small {
+  display: block;
+  font-size: 15px;
+  color: #ceff00;
+}
+
+.card .text strong {
+  font-size: 18px;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
+  white-space: normal;
+  max-width: 100%;
+}
+
+.right {
+  color: #ceff00;
+  font-size: 18px;
+}
+
+footer {
+  margin-top: 50px;
+  font-size:12px;
+  color: #ceff00;
+}
+
+footer a {
+  color: #ceff00;
+  text-decoration: underline;
+}
+.profile {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%; 
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.profile h2 {
+  margin-top: 10px;
+  font-size: 28px;
+  color: #ceff00;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
